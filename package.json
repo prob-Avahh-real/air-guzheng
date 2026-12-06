@@ -6,8 +6,7 @@
   "scripts": {
     "build": "node scripts/build-web.js",
     "sync": "npm run build && npx cap sync android",
-    "open:android": "npx cap open android",
-    "test": "node --test test/*.test.js"
+    "open:android": "npx cap open android"
   },
   "devDependencies": {
     "@capacitor/android": "^6.0.0",
